@@ -1,0 +1,1 @@
+Hukum Amdahl menyatakan bahwa percepatan maksimum atau speedup suatu program paralel dibatasi oleh fraksi sekuensial yang tidak dapat diparalelkan. Evaluasi efisiensi dan speedup pada sistem terdistribusi membandingkan waktu eksekusi sekuensial satu core terhadap waktu eksekusi paralel multi worker untuk mengukur pemanfaatan sumber daya komputasi secara optimal.

@@ -1,0 +1,1 @@
+Keamanan komunikasi jaringan soket TCP melindungi integritas dan kerahasiaan data yang dipertukarkan antara node Master dan Worker. Penerapan validasi skema pesan JSON, checksum header, dan penanganan timeout mencegah serangan injeksi paket serta mengisolasi node yang mengirimkan data tidak sesuai format protokol terdistribusi.

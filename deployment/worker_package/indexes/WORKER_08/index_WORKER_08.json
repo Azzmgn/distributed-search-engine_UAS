@@ -1,0 +1,759 @@
+{
+  "worker_id": "WORKER_08",
+  "total_documents": 10,
+  "unique_terms": 213,
+  "documents": {
+    "DOC011": {
+      "filename": "DOC011.txt",
+      "tokens_count": 31,
+      "snippet": "Remote Procedure Call atau RPC memungkinkan sebuah program komputer memanggil prosedur atau fungsi pada komputer lain di jaringan tanpa pemrogram harus menulis kode komunikasi soket tingkat rendah secara manual. Konsep ini mendasari banyak "
+    },
+    "DOC012": {
+      "filename": "DOC012.txt",
+      "tokens_count": 34,
+      "snippet": "Replikasi data pada beberapa node komputer meningkatkan keandalan dan toleransi kesalahan sistem terdistribusi. Mekanisme konsistensi kuorum memastikan operasi baca dan tulis menjangkau mayoritas node replika sehingga mencegah konflik pemba"
+    },
+    "DOC013": {
+      "filename": "DOC013.txt",
+      "tokens_count": 28,
+      "snippet": "Skalabilitas sistem terdistribusi dapat dicapai melalui penskalaan vertikal dengan menambah spesifikasi satu mesin atau penskalaan horisontal dengan menambah jumlah komputer dalam jaringan. Penskalaan horisontal lebih disukai dalam sistem p"
+    },
+    "DOC014": {
+      "filename": "DOC014.txt",
+      "tokens_count": 25,
+      "snippet": "Arsitektur peer-to-peer atau P2P mendistribusikan beban kerja secara merata di antara seluruh node yang berpartisipasi tanpa memerlukan server koordinasi terpusat. Setiap node dapat bertindak sebagai penyedia sekaligus konsumen sumber daya,"
+    },
+    "DOC015": {
+      "filename": "DOC015.txt",
+      "tokens_count": 30,
+      "snippet": "Sistem operasi modern mengelola konkurensi melalui proses dan thread. Thread berbagi ruang memori yang sama dalam proses induk sehingga overhead komunikasi sangat rendah, namun rentan terhadap race condition. Sebaliknya, proses multiprocess"
+    },
+    "DOC016": {
+      "filename": "DOC016.txt",
+      "tokens_count": 31,
+      "snippet": "Klaster komputer menggabungkan sejumlah komputer fisik yang saling terhubung melalui jaringan lokal berkecepatan tinggi agar bekerja sebagai satu kesatuan sistem komputasi terpadu. Penggunaan jaringan hotspot nirkabel lokal memungkinkan pem"
+    },
+    "DOC017": {
+      "filename": "DOC017.txt",
+      "tokens_count": 30,
+      "snippet": "Komputasi kinerja tinggi atau High Performance Computing menggabungkan superkomputer atau klaster terdistribusi untuk menyelesaikan kalkulasi matematika dan ilmiah berskala besar. Pemanfaatan akselerasi multi core dan penjadwalan tugas terd"
+    },
+    "DOC018": {
+      "filename": "DOC018.txt",
+      "tokens_count": 28,
+      "snippet": "Sistem temu balik informasi modern mengintegrasikan tahapan perayapan dokumen, tokenisasi, penyaringan stopword, pembentukan inverted index, hingga pengurutan peringkat skor relevansi. Pendistribusian indeks ke beberapa node Worker memungki"
+    },
+    "DOC019": {
+      "filename": "DOC019.txt",
+      "tokens_count": 29,
+      "snippet": "Sinkronisasi waktu fisik pada sistem terdistribusi sulit dicapai secara presisi mutlak karena adanya variasi latency jaringan. Konsep logis Lamport Timestamps dan Vector Clocks memberikan solusi dengan mendefinisikan hubungan sebab akibat a"
+    },
+    "DOC020": {
+      "filename": "DOC020.txt",
+      "tokens_count": 37,
+      "snippet": "Keamanan komunikasi jaringan soket TCP melindungi integritas dan kerahasiaan data yang dipertukarkan antara node Master dan Worker. Penerapan validasi skema pesan JSON, checksum header, dan penanganan timeout mencegah serangan injeksi paket"
+    }
+  },
+  "index": {
+    "remote": {
+      "DOC011": 1
+    },
+    "procedure": {
+      "DOC011": 1
+    },
+    "call": {
+      "DOC011": 1
+    },
+    "rpc": {
+      "DOC011": 1
+    },
+    "program": {
+      "DOC011": 1
+    },
+    "komputer": {
+      "DOC011": 2,
+      "DOC012": 1,
+      "DOC013": 1,
+      "DOC016": 2,
+      "DOC019": 1
+    },
+    "memanggil": {
+      "DOC011": 1
+    },
+    "prosedur": {
+      "DOC011": 1
+    },
+    "fungsi": {
+      "DOC011": 1
+    },
+    "jaringan": {
+      "DOC011": 1,
+      "DOC013": 1,
+      "DOC014": 1,
+      "DOC016": 2,
+      "DOC019": 1,
+      "DOC020": 1
+    },
+    "pemrogram": {
+      "DOC011": 1
+    },
+    "menulis": {
+      "DOC011": 1
+    },
+    "kode": {
+      "DOC011": 1
+    },
+    "komunikasi": {
+      "DOC011": 1,
+      "DOC015": 1,
+      "DOC020": 1
+    },
+    "soket": {
+      "DOC011": 1,
+      "DOC020": 1
+    },
+    "tingkat": {
+      "DOC011": 1
+    },
+    "rendah": {
+      "DOC011": 1,
+      "DOC015": 1,
+      "DOC018": 1
+    },
+    "manual": {
+      "DOC011": 1
+    },
+    "konsep": {
+      "DOC011": 1,
+      "DOC019": 1
+    },
+    "mendasari": {
+      "DOC011": 1
+    },
+    "protokol": {
+      "DOC011": 1,
+      "DOC020": 1
+    },
+    "layanan": {
+      "DOC011": 1
+    },
+    "mikro": {
+      "DOC011": 1
+    },
+    "framework": {
+      "DOC011": 1
+    },
+    "terdistribusi": {
+      "DOC011": 1,
+      "DOC012": 1,
+      "DOC013": 2,
+      "DOC016": 1,
+      "DOC017": 2,
+      "DOC019": 1,
+      "DOC020": 1
+    },
+    "modern": {
+      "DOC011": 1,
+      "DOC015": 1,
+      "DOC018": 1
+    },
+    "dan": {
+      "DOC011": 1,
+      "DOC012": 3,
+      "DOC013": 1,
+      "DOC014": 1,
+      "DOC015": 1,
+      "DOC016": 1,
+      "DOC017": 2,
+      "DOC019": 1,
+      "DOC020": 3
+    },
+    "arsitektur": {
+      "DOC011": 1,
+      "DOC014": 1
+    },
+    "komputasi": {
+      "DOC011": 1,
+      "DOC015": 1,
+      "DOC016": 1,
+      "DOC017": 1
+    },
+    "awan": {
+      "DOC011": 1
+    },
+    "replikasi": {
+      "DOC012": 1
+    },
+    "data": {
+      "DOC012": 2,
+      "DOC017": 1,
+      "DOC020": 2
+    },
+    "node": {
+      "DOC012": 3,
+      "DOC014": 2,
+      "DOC018": 1,
+      "DOC020": 2
+    },
+    "meningkatkan": {
+      "DOC012": 1
+    },
+    "keandalan": {
+      "DOC012": 1
+    },
+    "toleransi": {
+      "DOC012": 1
+    },
+    "kesalahan": {
+      "DOC012": 1
+    },
+    "sistem": {
+      "DOC012": 2,
+      "DOC013": 2,
+      "DOC015": 1,
+      "DOC016": 1,
+      "DOC018": 1,
+      "DOC019": 1
+    },
+    "mekanisme": {
+      "DOC012": 1
+    },
+    "konsistensi": {
+      "DOC012": 1
+    },
+    "kuorum": {
+      "DOC012": 1
+    },
+    "operasi": {
+      "DOC012": 1,
+      "DOC015": 1
+    },
+    "baca": {
+      "DOC012": 1
+    },
+    "tulis": {
+      "DOC012": 1
+    },
+    "menjangkau": {
+      "DOC012": 1
+    },
+    "mayoritas": {
+      "DOC012": 1
+    },
+    "replika": {
+      "DOC012": 1
+    },
+    "mencegah": {
+      "DOC012": 1,
+      "DOC020": 1
+    },
+    "konflik": {
+      "DOC012": 1
+    },
+    "pembaruan": {
+      "DOC012": 1
+    },
+    "mempertahankan": {
+      "DOC012": 1
+    },
+    "keutuhan": {
+      "DOC012": 1
+    },
+    "status": {
+      "DOC012": 1
+    },
+    "mengalami": {
+      "DOC012": 1
+    },
+    "kegagalan": {
+      "DOC012": 1
+    },
+    "skalabilitas": {
+      "DOC013": 1
+    },
+    "dicapai": {
+      "DOC013": 1,
+      "DOC019": 1
+    },
+    "penskalaan": {
+      "DOC013": 3
+    },
+    "vertikal": {
+      "DOC013": 1
+    },
+    "menambah": {
+      "DOC013": 2
+    },
+    "spesifikasi": {
+      "DOC013": 1
+    },
+    "mesin": {
+      "DOC013": 1
+    },
+    "horisontal": {
+      "DOC013": 2
+    },
+    "dalam": {
+      "DOC013": 2,
+      "DOC014": 1,
+      "DOC015": 1,
+      "DOC017": 1
+    },
+    "disukai": {
+      "DOC013": 1
+    },
+    "pencarian": {
+      "DOC013": 1,
+      "DOC018": 1
+    },
+    "menawarkan": {
+      "DOC013": 1
+    },
+    "fleksibilitas": {
+      "DOC013": 1
+    },
+    "kapasitas": {
+      "DOC013": 1
+    },
+    "efisiensi": {
+      "DOC013": 1
+    },
+    "biaya": {
+      "DOC013": 1
+    },
+    "peer-to-peer": {
+      "DOC014": 1
+    },
+    "p2p": {
+      "DOC014": 1
+    },
+    "mendistribusikan": {
+      "DOC014": 1
+    },
+    "beban": {
+      "DOC014": 1,
+      "DOC016": 1
+    },
+    "kerja": {
+      "DOC014": 1,
+      "DOC016": 1
+    },
+    "merata": {
+      "DOC014": 1
+    },
+    "berpartisipasi": {
+      "DOC014": 1
+    },
+    "server": {
+      "DOC014": 1
+    },
+    "koordinasi": {
+      "DOC014": 1
+    },
+    "terpusat": {
+      "DOC014": 1
+    },
+    "bertindak": {
+      "DOC014": 1
+    },
+    "penyedia": {
+      "DOC014": 1
+    },
+    "konsumen": {
+      "DOC014": 1
+    },
+    "daya": {
+      "DOC014": 1
+    },
+    "diterapkan": {
+      "DOC014": 1
+    },
+    "distribusi": {
+      "DOC014": 1
+    },
+    "file": {
+      "DOC014": 1
+    },
+    "terdesentralisasi": {
+      "DOC014": 1
+    },
+    "blockchain": {
+      "DOC014": 1
+    },
+    "mengelola": {
+      "DOC015": 1
+    },
+    "konkurensi": {
+      "DOC015": 1
+    },
+    "proses": {
+      "DOC015": 3
+    },
+    "thread": {
+      "DOC015": 2
+    },
+    "berbagi": {
+      "DOC015": 1
+    },
+    "ruang": {
+      "DOC015": 1
+    },
+    "memori": {
+      "DOC015": 1
+    },
+    "induk": {
+      "DOC015": 1
+    },
+    "overhead": {
+      "DOC015": 1
+    },
+    "rentan": {
+      "DOC015": 1
+    },
+    "race": {
+      "DOC015": 1
+    },
+    "condition": {
+      "DOC015": 1
+    },
+    "multiprocessing": {
+      "DOC015": 1
+    },
+    "terisolasi": {
+      "DOC015": 1
+    },
+    "sepenuhnya": {
+      "DOC015": 1
+    },
+    "aman": {
+      "DOC015": 1
+    },
+    "paralel": {
+      "DOC015": 1,
+      "DOC018": 1
+    },
+    "intensif": {
+      "DOC015": 1
+    },
+    "cpu": {
+      "DOC015": 1
+    },
+    "klaster": {
+      "DOC016": 2,
+      "DOC017": 1
+    },
+    "menggabungkan": {
+      "DOC016": 1,
+      "DOC017": 1
+    },
+    "fisik": {
+      "DOC016": 1,
+      "DOC019": 2
+    },
+    "terhubung": {
+      "DOC016": 1
+    },
+    "lokal": {
+      "DOC016": 2
+    },
+    "berkecepatan": {
+      "DOC016": 1
+    },
+    "kesatuan": {
+      "DOC016": 1
+    },
+    "terpadu": {
+      "DOC016": 1
+    },
+    "penggunaan": {
+      "DOC016": 1
+    },
+    "hotspot": {
+      "DOC016": 1
+    },
+    "nirkabel": {
+      "DOC016": 1
+    },
+    "pembentukan": {
+      "DOC016": 1,
+      "DOC018": 1
+    },
+    "mandiri": {
+      "DOC016": 1
+    },
+    "pengujian": {
+      "DOC016": 1
+    },
+    "algoritma": {
+      "DOC016": 1
+    },
+    "simulasi": {
+      "DOC016": 1
+    },
+    "ketergantungan": {
+      "DOC016": 1
+    },
+    "infrastruktur": {
+      "DOC016": 1
+    },
+    "eksternal": {
+      "DOC016": 1
+    },
+    "kinerja": {
+      "DOC017": 1
+    },
+    "high": {
+      "DOC017": 1
+    },
+    "performance": {
+      "DOC017": 1
+    },
+    "computing": {
+      "DOC017": 1
+    },
+    "superkomputer": {
+      "DOC017": 1
+    },
+    "menyelesaikan": {
+      "DOC017": 1
+    },
+    "kalkulasi": {
+      "DOC017": 1
+    },
+    "matematika": {
+      "DOC017": 1
+    },
+    "ilmiah": {
+      "DOC017": 1
+    },
+    "berskala": {
+      "DOC017": 1
+    },
+    "besar": {
+      "DOC017": 1
+    },
+    "pemanfaatan": {
+      "DOC017": 1
+    },
+    "akselerasi": {
+      "DOC017": 1
+    },
+    "multi": {
+      "DOC017": 1
+    },
+    "core": {
+      "DOC017": 1
+    },
+    "penjadwalan": {
+      "DOC017": 1
+    },
+    "tugas": {
+      "DOC017": 1
+    },
+    "pemrosesan": {
+      "DOC017": 1
+    },
+    "jutaan": {
+      "DOC017": 1
+    },
+    "teks": {
+      "DOC017": 1
+    },
+    "singkat": {
+      "DOC017": 1
+    },
+    "temu": {
+      "DOC018": 1
+    },
+    "informasi": {
+      "DOC018": 1
+    },
+    "mengintegrasikan": {
+      "DOC018": 1
+    },
+    "tahapan": {
+      "DOC018": 1
+    },
+    "perayapan": {
+      "DOC018": 1
+    },
+    "dokumen": {
+      "DOC018": 1
+    },
+    "tokenisasi": {
+      "DOC018": 1
+    },
+    "penyaringan": {
+      "DOC018": 1
+    },
+    "stopword": {
+      "DOC018": 1
+    },
+    "inverted": {
+      "DOC018": 1
+    },
+    "index": {
+      "DOC018": 1
+    },
+    "pengurutan": {
+      "DOC018": 1
+    },
+    "peringkat": {
+      "DOC018": 1
+    },
+    "skor": {
+      "DOC018": 1
+    },
+    "relevansi": {
+      "DOC018": 1
+    },
+    "pendistribusian": {
+      "DOC018": 1
+    },
+    "indeks": {
+      "DOC018": 1
+    },
+    "worker": {
+      "DOC018": 1,
+      "DOC020": 1
+    },
+    "query": {
+      "DOC018": 1
+    },
+    "kunci": {
+      "DOC018": 1
+    },
+    "latensi": {
+      "DOC018": 1
+    },
+    "sinkronisasi": {
+      "DOC019": 1
+    },
+    "sulit": {
+      "DOC019": 1
+    },
+    "presisi": {
+      "DOC019": 1
+    },
+    "mutlak": {
+      "DOC019": 1
+    },
+    "variasi": {
+      "DOC019": 1
+    },
+    "latency": {
+      "DOC019": 1
+    },
+    "logis": {
+      "DOC019": 1
+    },
+    "lamport": {
+      "DOC019": 1
+    },
+    "timestamps": {
+      "DOC019": 1
+    },
+    "vector": {
+      "DOC019": 1
+    },
+    "clocks": {
+      "DOC019": 1
+    },
+    "solusi": {
+      "DOC019": 1
+    },
+    "mendefinisikan": {
+      "DOC019": 1
+    },
+    "hubungan": {
+      "DOC019": 1
+    },
+    "akibat": {
+      "DOC019": 1
+    },
+    "peristiwa": {
+      "DOC019": 1
+    },
+    "bergantung": {
+      "DOC019": 1
+    },
+    "jam": {
+      "DOC019": 1
+    },
+    "perangkat": {
+      "DOC019": 1
+    },
+    "keras": {
+      "DOC019": 1
+    },
+    "keamanan": {
+      "DOC020": 1
+    },
+    "tcp": {
+      "DOC020": 1
+    },
+    "melindungi": {
+      "DOC020": 1
+    },
+    "integritas": {
+      "DOC020": 1
+    },
+    "kerahasiaan": {
+      "DOC020": 1
+    },
+    "dipertukarkan": {
+      "DOC020": 1
+    },
+    "master": {
+      "DOC020": 1
+    },
+    "penerapan": {
+      "DOC020": 1
+    },
+    "validasi": {
+      "DOC020": 1
+    },
+    "skema": {
+      "DOC020": 1
+    },
+    "pesan": {
+      "DOC020": 1
+    },
+    "json": {
+      "DOC020": 1
+    },
+    "checksum": {
+      "DOC020": 1
+    },
+    "header": {
+      "DOC020": 1
+    },
+    "penanganan": {
+      "DOC020": 1
+    },
+    "timeout": {
+      "DOC020": 1
+    },
+    "serangan": {
+      "DOC020": 1
+    },
+    "injeksi": {
+      "DOC020": 1
+    },
+    "paket": {
+      "DOC020": 1
+    },
+    "mengisolasi": {
+      "DOC020": 1
+    },
+    "mengirimkan": {
+      "DOC020": 1
+    },
+    "sesuai": {
+      "DOC020": 1
+    },
+    "format": {
+      "DOC020": 1
+    }
+  }
+}

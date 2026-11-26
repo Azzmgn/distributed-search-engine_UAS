@@ -1,0 +1,1 @@
+Remote Procedure Call atau RPC memungkinkan sebuah program komputer memanggil prosedur atau fungsi pada komputer lain di jaringan tanpa pemrogram harus menulis kode komunikasi soket tingkat rendah secara manual. Konsep ini mendasari banyak protokol layanan mikro, framework terdistribusi modern, dan arsitektur komputasi awan.

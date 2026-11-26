@@ -1,0 +1,1 @@
+Sinkronisasi waktu fisik pada sistem terdistribusi sulit dicapai secara presisi mutlak karena adanya variasi latency jaringan. Konsep logis Lamport Timestamps dan Vector Clocks memberikan solusi dengan mendefinisikan hubungan sebab akibat antar peristiwa tanpa bergantung pada jam fisik perangkat keras komputer.

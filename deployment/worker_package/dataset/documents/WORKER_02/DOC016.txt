@@ -1,0 +1,1 @@
+Klaster komputer menggabungkan sejumlah komputer fisik yang saling terhubung melalui jaringan lokal berkecepatan tinggi agar bekerja sebagai satu kesatuan sistem komputasi terpadu. Penggunaan jaringan hotspot nirkabel lokal memungkinkan pembentukan klaster terdistribusi mandiri untuk pengujian algoritma dan simulasi beban kerja tanpa ketergantungan infrastruktur eksternal.

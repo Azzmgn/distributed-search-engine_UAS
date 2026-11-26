@@ -1,0 +1,1 @@
+Sistem temu balik informasi modern mengintegrasikan tahapan perayapan dokumen, tokenisasi, penyaringan stopword, pembentukan inverted index, hingga pengurutan peringkat skor relevansi. Pendistribusian indeks ke beberapa node Worker memungkinkan pencarian query kata kunci dilakukan secara paralel dengan latensi sangat rendah.

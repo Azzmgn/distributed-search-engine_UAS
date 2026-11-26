@@ -1,0 +1,6 @@
+method,status,requested_workers,actual_workers,documents_expected,documents_processed,queries,queries_responded,matching_documents,index_time_sec,search_time_sec,execution_time_sec,speedup,parallel_efficiency_percent,throughput_docs_per_sec,throughput_queries_per_sec,cpu_usage_percent_avg,ram_usage_mb_peak,details,query_results_match_sequential
+DISTRIBUTED,COMPLETED,1,1,24,24,1,1,18,2.6683,0.0024,2.6708,0.024,2.4,8.99,0.37,40.9,6939.62,requested_workers=1; actual_workers=1; search_workers_responded=1/1,True
+DISTRIBUTED,COMPLETED,2,2,24,24,1,1,18,4.103,0.0034,4.1064,0.016,0.8,5.84,0.24,86.16,13998.22,requested_workers=2; actual_workers=2; search_workers_responded=1/1,True
+DISTRIBUTED,SKIPPED_INSUFFICIENT_WORKERS,4,0,24,0,1,0,0,,,,,,,,,,Requested 4 ONLINE Workers; fewer are available.,
+DISTRIBUTED,SKIPPED_INSUFFICIENT_WORKERS,6,0,24,0,1,0,0,,,,,,,,,,Requested 6 ONLINE Workers; fewer are available.,
+DISTRIBUTED,SKIPPED_INSUFFICIENT_WORKERS,9,0,24,0,1,0,0,,,,,,,,,,Requested 9 ONLINE Workers; fewer are available.,

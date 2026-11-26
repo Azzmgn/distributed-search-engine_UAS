@@ -1,0 +1,1 @@
+Teorema CAP dalam komputasi terdistribusi membuktikan bahwa sistem penyimpanan data terdistribusi hanya dapat menjamin maksimal dua dari tiga sifat utama yaitu Consistency, Availability, dan Partition Tolerance. Dalam kondisi jaringan riil yang rentan terhadap partisi atau gangguan koneksi, arsitek sistem harus memilih kompromi antara konsistensi ketat atau ketersediaan tinggi.

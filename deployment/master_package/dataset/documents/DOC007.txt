@@ -1,0 +1,1 @@
+Mekanisme fault tolerance menjamin ketersediaan sistem saat terjadi kegagalan perangkat keras atau terputusnya koneksi jaringan. Dengan protokol heartbeat periodik, Master dapat mendeteksi Worker yang crash atau unresponsif dalam batas waktu timeout, kemudian secara otomatis menjadwalkan ulang dan mendistribusikan tugas yang tertunda ke Worker sehat lainnya.

@@ -1,0 +1,1 @@
+Komputasi kinerja tinggi atau High Performance Computing menggabungkan superkomputer atau klaster terdistribusi untuk menyelesaikan kalkulasi matematika dan ilmiah berskala besar. Pemanfaatan akselerasi multi core dan penjadwalan tugas terdistribusi memungkinkan pemrosesan jutaan data teks dalam waktu yang sangat singkat.

@@ -1,0 +1,13 @@
+# Core System Dependencies
+psutil>=5.9.0
+
+# Testing Framework
+pytest>=7.4.0
+
+# Optional Enhancement (for colorized CLI logging if needed)
+colorama>=0.4.6
+
+# Note:
+# scikit-learn dapat ditambahkan pada tahap selanjutnya jika diperlukan
+# untuk perbandingan komputasi TF-IDF / BM25.
+# Prioritas utama saat ini mengandalkan Python Standard Library.

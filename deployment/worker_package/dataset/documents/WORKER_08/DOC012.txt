@@ -1,0 +1,1 @@
+Replikasi data pada beberapa node komputer meningkatkan keandalan dan toleransi kesalahan sistem terdistribusi. Mekanisme konsistensi kuorum memastikan operasi baca dan tulis menjangkau mayoritas node replika sehingga mencegah konflik pembaruan data dan mempertahankan keutuhan status sistem meskipun sebagian node mengalami kegagalan.

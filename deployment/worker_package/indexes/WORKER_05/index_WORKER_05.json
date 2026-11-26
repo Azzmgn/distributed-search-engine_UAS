@@ -1,0 +1,881 @@
+{
+  "worker_id": "WORKER_05",
+  "total_documents": 14,
+  "unique_terms": 235,
+  "documents": {
+    "DOC001": {
+      "filename": "DOC001.txt",
+      "tokens_count": 36,
+      "snippet": "Arsitektur Master-Worker merupakan pola desain fundamental dalam sistem terdistribusi. Pada model ini, satu node bertindak sebagai Master yang bertanggung jawab mengatur koordinasi, dekomposisi tugas, dan alokasi beban kerja. Sejumlah node "
+    },
+    "DOC002": {
+      "filename": "DOC002.txt",
+      "tokens_count": 37,
+      "snippet": "Pemrosesan paralel dengan multiprocessing memanfaatkan beberapa core CPU fisik secara simultan. Dalam lingkungan bahasa pemrograman Python, multiprocessing memungkinkan eksekusi program melewati batasan Global Interpreter Lock atau GIL deng"
+    },
+    "DOC003": {
+      "filename": "DOC003.txt",
+      "tokens_count": 41,
+      "snippet": "Protokol komunikasi jaringan TCP socket menyediakan layanan transmisi data yang andal, berurutan, dan bebas kesalahan antar komputer. Karena TCP bekerja berbasis aliran byte atau byte stream, aplikasi terdistribusi harus menerapkan mekanism"
+    },
+    "DOC004": {
+      "filename": "DOC004.txt",
+      "tokens_count": 32,
+      "snippet": "Struktur data inverted index adalah tulang punggung mesin pencari temu balik informasi. Inverted index memetakan setiap kata kunci atau token ke daftar dokumen yang memuat kata tersebut beserta frekuensi kemunculannya. Dengan struktur ini, "
+    },
+    "DOC005": {
+      "filename": "DOC005.txt",
+      "tokens_count": 38,
+      "snippet": "Algoritma pemeringkatan TF-IDF menghitung bobot relevansi kata berdasarkan frekuensi istilah dalam dokumen dan kebalikan frekuensi dokumen dalam korpus. Pendekatan yang lebih modern seperti algoritma Okapi BM25 menambahkan parameter saturas"
+    },
+    "DOC006": {
+      "filename": "DOC006.txt",
+      "tokens_count": 34,
+      "snippet": "Dynamic load balancing bertujuan mendistribusikan beban kerja secara adaptif pada komputer Worker dengan spesifikasi perangkat keras yang heterogen. Dengan memperhitungkan jumlah core prosesor, kapasitas RAM, dan kecepatan pemrosesan aktual"
+    },
+    "DOC007": {
+      "filename": "DOC007.txt",
+      "tokens_count": 32,
+      "snippet": "Mekanisme fault tolerance menjamin ketersediaan sistem saat terjadi kegagalan perangkat keras atau terputusnya koneksi jaringan. Dengan protokol heartbeat periodik, Master dapat mendeteksi Worker yang crash atau unresponsif dalam batas wakt"
+    },
+    "DOC008": {
+      "filename": "DOC008.txt",
+      "tokens_count": 30,
+      "snippet": "Hukum Amdahl menyatakan bahwa percepatan maksimum atau speedup suatu program paralel dibatasi oleh fraksi sekuensial yang tidak dapat diparalelkan. Evaluasi efisiensi dan speedup pada sistem terdistribusi membandingkan waktu eksekusi sekuen"
+    },
+    "DOC009": {
+      "filename": "DOC009.txt",
+      "tokens_count": 35,
+      "snippet": "Paradigma MapReduce membagi komputasi terdistribusi menjadi dua fase utama yaitu tahap Map untuk menyaring dan memetakan data secara paralel, serta tahap Reduce untuk mengumpulkan dan menggabungkan hasil perantara. Model pemrograman ini ban"
+    },
+    "DOC010": {
+      "filename": "DOC010.txt",
+      "tokens_count": 34,
+      "snippet": "Teorema CAP dalam komputasi terdistribusi membuktikan bahwa sistem penyimpanan data terdistribusi hanya dapat menjamin maksimal dua dari tiga sifat utama yaitu Consistency, Availability, dan Partition Tolerance. Dalam kondisi jaringan riil "
+    },
+    "test_d1": {
+      "filename": "test_d1.txt",
+      "tokens_count": 5,
+      "snippet": "Sistem komputasi terdistribusi Master Worker."
+    },
+    "test_d2": {
+      "filename": "test_d2.txt",
+      "tokens_count": 4,
+      "snippet": "Pemrosesan paralel dengan multiprocessing Python."
+    },
+    "test_d3": {
+      "filename": "test_d3.txt",
+      "tokens_count": 6,
+      "snippet": "Inverted index memetakan token ke dokumen ID."
+    },
+    "test_d4": {
+      "filename": "test_d4.txt",
+      "tokens_count": 6,
+      "snippet": "Evaluasi performa speedup dan throughput sistem."
+    }
+  },
+  "index": {
+    "arsitektur": {
+      "DOC001": 1
+    },
+    "master-worker": {
+      "DOC001": 1
+    },
+    "pola": {
+      "DOC001": 1
+    },
+    "desain": {
+      "DOC001": 1
+    },
+    "fundamental": {
+      "DOC001": 1
+    },
+    "dalam": {
+      "DOC001": 1,
+      "DOC002": 1,
+      "DOC004": 1,
+      "DOC005": 2,
+      "DOC007": 1,
+      "DOC009": 1,
+      "DOC010": 2
+    },
+    "sistem": {
+      "DOC001": 1,
+      "DOC006": 1,
+      "DOC007": 1,
+      "DOC008": 1,
+      "DOC010": 2,
+      "test_d1": 1,
+      "test_d4": 1
+    },
+    "terdistribusi": {
+      "DOC001": 1,
+      "DOC003": 1,
+      "DOC006": 1,
+      "DOC008": 1,
+      "DOC009": 1,
+      "DOC010": 2,
+      "test_d1": 1
+    },
+    "model": {
+      "DOC001": 1,
+      "DOC009": 1
+    },
+    "node": {
+      "DOC001": 2
+    },
+    "bertindak": {
+      "DOC001": 2
+    },
+    "master": {
+      "DOC001": 3,
+      "DOC007": 1,
+      "test_d1": 1
+    },
+    "bertanggung": {
+      "DOC001": 1
+    },
+    "mengatur": {
+      "DOC001": 1
+    },
+    "koordinasi": {
+      "DOC001": 1
+    },
+    "dekomposisi": {
+      "DOC001": 1
+    },
+    "tugas": {
+      "DOC001": 1,
+      "DOC007": 1
+    },
+    "dan": {
+      "DOC001": 2,
+      "DOC002": 1,
+      "DOC003": 2,
+      "DOC005": 3,
+      "DOC006": 1,
+      "DOC007": 1,
+      "DOC008": 1,
+      "DOC009": 3,
+      "DOC010": 1,
+      "test_d4": 1
+    },
+    "alokasi": {
+      "DOC001": 1
+    },
+    "beban": {
+      "DOC001": 1,
+      "DOC006": 1
+    },
+    "kerja": {
+      "DOC001": 1,
+      "DOC006": 1
+    },
+    "worker": {
+      "DOC001": 1,
+      "DOC006": 2,
+      "DOC007": 2,
+      "DOC008": 1,
+      "test_d1": 1
+    },
+    "menerima": {
+      "DOC001": 1
+    },
+    "perintah": {
+      "DOC001": 1
+    },
+    "mengeksekusi": {
+      "DOC001": 1,
+      "DOC002": 1
+    },
+    "komputasi": {
+      "DOC001": 1,
+      "DOC002": 1,
+      "DOC006": 1,
+      "DOC008": 1,
+      "DOC009": 1,
+      "DOC010": 1,
+      "test_d1": 1
+    },
+    "mandiri": {
+      "DOC001": 1
+    },
+    "mengembalikan": {
+      "DOC001": 1
+    },
+    "hasil": {
+      "DOC001": 1,
+      "DOC009": 1
+    },
+    "pemrosesan": {
+      "DOC001": 1,
+      "DOC002": 1,
+      "DOC006": 1,
+      "DOC009": 1,
+      "test_d2": 1
+    },
+    "jaringan": {
+      "DOC001": 1,
+      "DOC003": 2,
+      "DOC007": 1,
+      "DOC010": 1
+    },
+    "paralel": {
+      "DOC002": 1,
+      "DOC006": 1,
+      "DOC008": 2,
+      "DOC009": 1,
+      "test_d2": 1
+    },
+    "multiprocessing": {
+      "DOC002": 2,
+      "test_d2": 1
+    },
+    "memanfaatkan": {
+      "DOC002": 1
+    },
+    "core": {
+      "DOC002": 1,
+      "DOC006": 1,
+      "DOC008": 1
+    },
+    "cpu": {
+      "DOC002": 1
+    },
+    "fisik": {
+      "DOC002": 1
+    },
+    "simultan": {
+      "DOC002": 1
+    },
+    "lingkungan": {
+      "DOC002": 1
+    },
+    "bahasa": {
+      "DOC002": 1
+    },
+    "pemrograman": {
+      "DOC002": 1,
+      "DOC009": 1
+    },
+    "python": {
+      "DOC002": 1,
+      "test_d2": 1
+    },
+    "eksekusi": {
+      "DOC002": 1,
+      "DOC008": 2
+    },
+    "program": {
+      "DOC002": 1,
+      "DOC008": 1
+    },
+    "melewati": {
+      "DOC002": 1
+    },
+    "batasan": {
+      "DOC002": 1
+    },
+    "global": {
+      "DOC002": 1
+    },
+    "interpreter": {
+      "DOC002": 1
+    },
+    "lock": {
+      "DOC002": 1
+    },
+    "gil": {
+      "DOC002": 1
+    },
+    "cara": {
+      "DOC002": 1
+    },
+    "menciptakan": {
+      "DOC002": 1
+    },
+    "proses": {
+      "DOC002": 2,
+      "DOC004": 1
+    },
+    "independen": {
+      "DOC002": 1
+    },
+    "terpisah": {
+      "DOC002": 1
+    },
+    "memiliki": {
+      "DOC002": 1
+    },
+    "ruang": {
+      "DOC002": 1
+    },
+    "memori": {
+      "DOC002": 1
+    },
+    "instruksi": {
+      "DOC002": 1
+    },
+    "bebas": {
+      "DOC002": 1,
+      "DOC003": 1
+    },
+    "mengunci": {
+      "DOC002": 1
+    },
+    "protokol": {
+      "DOC003": 1,
+      "DOC007": 1
+    },
+    "komunikasi": {
+      "DOC003": 1
+    },
+    "tcp": {
+      "DOC003": 2
+    },
+    "socket": {
+      "DOC003": 1
+    },
+    "menyediakan": {
+      "DOC003": 1
+    },
+    "layanan": {
+      "DOC003": 1
+    },
+    "transmisi": {
+      "DOC003": 1
+    },
+    "data": {
+      "DOC003": 1,
+      "DOC004": 1,
+      "DOC009": 2,
+      "DOC010": 1
+    },
+    "andal": {
+      "DOC003": 1
+    },
+    "berurutan": {
+      "DOC003": 1
+    },
+    "kesalahan": {
+      "DOC003": 1
+    },
+    "komputer": {
+      "DOC003": 1,
+      "DOC006": 1
+    },
+    "berbasis": {
+      "DOC003": 1
+    },
+    "aliran": {
+      "DOC003": 1
+    },
+    "byte": {
+      "DOC003": 2
+    },
+    "stream": {
+      "DOC003": 1
+    },
+    "aplikasi": {
+      "DOC003": 1
+    },
+    "menerapkan": {
+      "DOC003": 1
+    },
+    "mekanisme": {
+      "DOC003": 1,
+      "DOC007": 1
+    },
+    "length": {
+      "DOC003": 1
+    },
+    "prefix": {
+      "DOC003": 1
+    },
+    "framing": {
+      "DOC003": 1
+    },
+    "memisahkan": {
+      "DOC003": 1
+    },
+    "batas": {
+      "DOC003": 1,
+      "DOC007": 1
+    },
+    "pesan": {
+      "DOC003": 1
+    },
+    "json": {
+      "DOC003": 1
+    },
+    "mencegah": {
+      "DOC003": 1,
+      "DOC006": 1
+    },
+    "fenomena": {
+      "DOC003": 1
+    },
+    "fragmentasi": {
+      "DOC003": 1
+    },
+    "paket": {
+      "DOC003": 1
+    },
+    "sticky": {
+      "DOC003": 1
+    },
+    "packets": {
+      "DOC003": 1
+    },
+    "buffer": {
+      "DOC003": 1
+    },
+    "struktur": {
+      "DOC004": 2
+    },
+    "inverted": {
+      "DOC004": 2,
+      "test_d3": 1
+    },
+    "index": {
+      "DOC004": 2,
+      "test_d3": 1
+    },
+    "tulang": {
+      "DOC004": 1
+    },
+    "punggung": {
+      "DOC004": 1
+    },
+    "mesin": {
+      "DOC004": 1,
+      "DOC009": 1
+    },
+    "pencari": {
+      "DOC004": 1,
+      "DOC009": 1
+    },
+    "temu": {
+      "DOC004": 1
+    },
+    "informasi": {
+      "DOC004": 1,
+      "DOC005": 1
+    },
+    "memetakan": {
+      "DOC004": 1,
+      "DOC009": 1,
+      "test_d3": 1
+    },
+    "kunci": {
+      "DOC004": 1
+    },
+    "token": {
+      "DOC004": 1,
+      "test_d3": 1
+    },
+    "daftar": {
+      "DOC004": 1
+    },
+    "dokumen": {
+      "DOC004": 2,
+      "DOC005": 3,
+      "test_d3": 1
+    },
+    "memuat": {
+      "DOC004": 1
+    },
+    "beserta": {
+      "DOC004": 1
+    },
+    "frekuensi": {
+      "DOC004": 1,
+      "DOC005": 3
+    },
+    "kemunculannya": {
+      "DOC004": 1
+    },
+    "pencarian": {
+      "DOC004": 1,
+      "DOC005": 1
+    },
+    "relevan": {
+      "DOC004": 1
+    },
+    "kompleksitas": {
+      "DOC004": 1
+    },
+    "efisien": {
+      "DOC004": 1
+    },
+    "memindai": {
+      "DOC004": 1
+    },
+    "korpus": {
+      "DOC004": 1,
+      "DOC005": 1
+    },
+    "teks": {
+      "DOC004": 1
+    },
+    "algoritma": {
+      "DOC005": 2
+    },
+    "pemeringkatan": {
+      "DOC005": 2
+    },
+    "tf-idf": {
+      "DOC005": 1
+    },
+    "menghitung": {
+      "DOC005": 1
+    },
+    "bobot": {
+      "DOC005": 1
+    },
+    "relevansi": {
+      "DOC005": 1
+    },
+    "berdasarkan": {
+      "DOC005": 1
+    },
+    "istilah": {
+      "DOC005": 2
+    },
+    "kebalikan": {
+      "DOC005": 1
+    },
+    "pendekatan": {
+      "DOC005": 1
+    },
+    "modern": {
+      "DOC005": 1,
+      "DOC009": 1
+    },
+    "okapi": {
+      "DOC005": 1
+    },
+    "bm25": {
+      "DOC005": 1
+    },
+    "menambahkan": {
+      "DOC005": 1
+    },
+    "parameter": {
+      "DOC005": 1
+    },
+    "saturasi": {
+      "DOC005": 1
+    },
+    "normalisasi": {
+      "DOC005": 1
+    },
+    "menghasilkan": {
+      "DOC005": 1
+    },
+    "skor": {
+      "DOC005": 1
+    },
+    "akurat": {
+      "DOC005": 1
+    },
+    "stabil": {
+      "DOC005": 1
+    },
+    "dynamic": {
+      "DOC006": 1
+    },
+    "load": {
+      "DOC006": 1
+    },
+    "balancing": {
+      "DOC006": 1
+    },
+    "bertujuan": {
+      "DOC006": 1
+    },
+    "mendistribusikan": {
+      "DOC006": 1,
+      "DOC007": 1
+    },
+    "adaptif": {
+      "DOC006": 1
+    },
+    "spesifikasi": {
+      "DOC006": 1
+    },
+    "perangkat": {
+      "DOC006": 1,
+      "DOC007": 1
+    },
+    "keras": {
+      "DOC006": 1,
+      "DOC007": 1
+    },
+    "heterogen": {
+      "DOC006": 1
+    },
+    "memperhitungkan": {
+      "DOC006": 1
+    },
+    "prosesor": {
+      "DOC006": 1
+    },
+    "kapasitas": {
+      "DOC006": 1
+    },
+    "ram": {
+      "DOC006": 1
+    },
+    "kecepatan": {
+      "DOC006": 1
+    },
+    "aktual": {
+      "DOC006": 1
+    },
+    "timbulnya": {
+      "DOC006": 1
+    },
+    "straggler": {
+      "DOC006": 1
+    },
+    "memperlambat": {
+      "DOC006": 1
+    },
+    "total": {
+      "DOC006": 1
+    },
+    "penyelesaian": {
+      "DOC006": 1
+    },
+    "fault": {
+      "DOC007": 1
+    },
+    "tolerance": {
+      "DOC007": 1,
+      "DOC010": 1
+    },
+    "menjamin": {
+      "DOC007": 1,
+      "DOC010": 1
+    },
+    "ketersediaan": {
+      "DOC007": 1,
+      "DOC010": 1
+    },
+    "kegagalan": {
+      "DOC007": 1
+    },
+    "terputusnya": {
+      "DOC007": 1
+    },
+    "koneksi": {
+      "DOC007": 1,
+      "DOC010": 1
+    },
+    "heartbeat": {
+      "DOC007": 1
+    },
+    "periodik": {
+      "DOC007": 1
+    },
+    "mendeteksi": {
+      "DOC007": 1
+    },
+    "crash": {
+      "DOC007": 1
+    },
+    "unresponsif": {
+      "DOC007": 1
+    },
+    "timeout": {
+      "DOC007": 1
+    },
+    "otomatis": {
+      "DOC007": 1
+    },
+    "menjadwalkan": {
+      "DOC007": 1
+    },
+    "ulang": {
+      "DOC007": 1
+    },
+    "tertunda": {
+      "DOC007": 1
+    },
+    "sehat": {
+      "DOC007": 1
+    },
+    "hukum": {
+      "DOC008": 1
+    },
+    "amdahl": {
+      "DOC008": 1
+    },
+    "percepatan": {
+      "DOC008": 1
+    },
+    "maksimum": {
+      "DOC008": 1
+    },
+    "speedup": {
+      "DOC008": 2,
+      "test_d4": 1
+    },
+    "dibatasi": {
+      "DOC008": 1
+    },
+    "fraksi": {
+      "DOC008": 1
+    },
+    "sekuensial": {
+      "DOC008": 2
+    },
+    "diparalelkan": {
+      "DOC008": 1
+    },
+    "evaluasi": {
+      "DOC008": 1,
+      "test_d4": 1
+    },
+    "efisiensi": {
+      "DOC008": 1
+    },
+    "membandingkan": {
+      "DOC008": 1
+    },
+    "multi": {
+      "DOC008": 1
+    },
+    "mengukur": {
+      "DOC008": 1
+    },
+    "pemanfaatan": {
+      "DOC008": 1
+    },
+    "daya": {
+      "DOC008": 1
+    },
+    "optimal": {
+      "DOC008": 1
+    },
+    "paradigma": {
+      "DOC009": 1
+    },
+    "mapreduce": {
+      "DOC009": 1
+    },
+    "membagi": {
+      "DOC009": 1
+    },
+    "fase": {
+      "DOC009": 1
+    },
+    "utama": {
+      "DOC009": 1,
+      "DOC010": 1
+    },
+    "tahap": {
+      "DOC009": 2
+    },
+    "map": {
+      "DOC009": 1
+    },
+    "menyaring": {
+      "DOC009": 1
+    },
+    "reduce": {
+      "DOC009": 1
+    },
+    "mengumpulkan": {
+      "DOC009": 1
+    },
+    "menggabungkan": {
+      "DOC009": 1
+    },
+    "perantara": {
+      "DOC009": 1
+    },
+    "diimplementasikan": {
+      "DOC009": 1
+    },
+    "skala": {
+      "DOC009": 1
+    },
+    "besar": {
+      "DOC009": 1
+    },
+    "pembangunan": {
+      "DOC009": 1
+    },
+    "indeks": {
+      "DOC009": 1
+    },
+    "teorema": {
+      "DOC010": 1
+    },
+    "cap": {
+      "DOC010": 1
+    },
+    "membuktikan": {
+      "DOC010": 1
+    },
+    "penyimpanan": {
+      "DOC010": 1
+    },
+    "maksimal": {
+      "DOC010": 1
+    },
+    "sifat": {
+      "DOC010": 1
+    },
+    "consistency": {
+      "DOC010": 1
+    },
+    "availability": {
+      "DOC010": 1
+    },
+    "partition": {
+      "DOC010": 1
+    },
+    "kondisi": {
+      "DOC010": 1
+    },
+    "riil": {
+      "DOC010": 1
+    },
+    "rentan": {
+      "DOC010": 1
+    },
+    "partisi": {
+      "DOC010": 1
+    },
+    "gangguan": {
+      "DOC010": 1
+    },
+    "arsitek": {
+      "DOC010": 1
+    },
+    "memilih": {
+      "DOC010": 1
+    },
+    "kompromi": {
+      "DOC010": 1
+    },
+    "konsistensi": {
+      "DOC010": 1
+    },
+    "ketat": {
+      "DOC010": 1
+    },
+    "id": {
+      "test_d3": 1
+    },
+    "performa": {
+      "test_d4": 1
+    },
+    "throughput": {
+      "test_d4": 1
+    }
+  }
+}

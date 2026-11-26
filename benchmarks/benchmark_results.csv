@@ -1,0 +1,4 @@
+method,status,requested_workers,actual_workers,documents_expected,documents_processed,queries,queries_responded,matching_documents,index_time_sec,search_time_sec,execution_time_sec,speedup,parallel_efficiency_percent,throughput_docs_per_sec,throughput_queries_per_sec,cpu_usage_percent_avg,ram_usage_mb_peak,details,query_results_match_sequential
+SEQUENTIAL,COMPLETED,1,1,24,24,1,1,18,0.0016,0.009,0.0107,1.0,100.0,2244.06,93.5,43.95,24.55,processes=1; same dataset and query list,
+LOCAL_PARALLEL,COMPLETED,4,4,24,24,1,1,18,1.2284,0.0143,1.2428,0.009,0.22,19.31,0.8,6.77,110.0,processes=4; same dataset and query list,True
+DISTRIBUTED,COMPLETED,2,2,24,24,1,1,18,4.7616,0.0036,4.7652,0.002,0.1,5.04,0.21,82.64,14093.39,requested_workers=2; actual_workers=2; search_workers_responded=1/1,True

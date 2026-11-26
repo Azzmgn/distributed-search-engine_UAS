@@ -1,0 +1,1 @@
+Arsitektur peer-to-peer atau P2P mendistribusikan beban kerja secara merata di antara seluruh node yang berpartisipasi tanpa memerlukan server koordinasi terpusat. Setiap node dapat bertindak sebagai penyedia sekaligus konsumen sumber daya, yang banyak diterapkan dalam distribusi file terdesentralisasi dan jaringan blockchain.

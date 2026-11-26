@@ -1,0 +1,90 @@
+{
+  "worker_id": "WORKER_TASK_01",
+  "total_documents": 4,
+  "unique_terms": 20,
+  "documents": {
+    "TEST_D1": {
+      "filename": "test_d1.txt",
+      "tokens_count": 5,
+      "snippet": "Sistem komputasi terdistribusi Master Worker."
+    },
+    "TEST_D2": {
+      "filename": "test_d2.txt",
+      "tokens_count": 4,
+      "snippet": "Pemrosesan paralel dengan multiprocessing Python."
+    },
+    "TEST_D3": {
+      "filename": "test_d3.txt",
+      "tokens_count": 6,
+      "snippet": "Inverted index memetakan token ke dokumen ID."
+    },
+    "TEST_D4": {
+      "filename": "test_d4.txt",
+      "tokens_count": 6,
+      "snippet": "Evaluasi performa speedup dan throughput sistem."
+    }
+  },
+  "index": {
+    "sistem": {
+      "TEST_D1": 1,
+      "TEST_D4": 1
+    },
+    "komputasi": {
+      "TEST_D1": 1
+    },
+    "terdistribusi": {
+      "TEST_D1": 1
+    },
+    "master": {
+      "TEST_D1": 1
+    },
+    "worker": {
+      "TEST_D1": 1
+    },
+    "pemrosesan": {
+      "TEST_D2": 1
+    },
+    "paralel": {
+      "TEST_D2": 1
+    },
+    "multiprocessing": {
+      "TEST_D2": 1
+    },
+    "python": {
+      "TEST_D2": 1
+    },
+    "inverted": {
+      "TEST_D3": 1
+    },
+    "index": {
+      "TEST_D3": 1
+    },
+    "memetakan": {
+      "TEST_D3": 1
+    },
+    "token": {
+      "TEST_D3": 1
+    },
+    "dokumen": {
+      "TEST_D3": 1
+    },
+    "id": {
+      "TEST_D3": 1
+    },
+    "evaluasi": {
+      "TEST_D4": 1
+    },
+    "performa": {
+      "TEST_D4": 1
+    },
+    "speedup": {
+      "TEST_D4": 1
+    },
+    "dan": {
+      "TEST_D4": 1
+    },
+    "throughput": {
+      "TEST_D4": 1
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Sistem operasi modern mengelola konkurensi melalui proses dan thread. Thread berbagi ruang memori yang sama dalam proses induk sehingga overhead komunikasi sangat rendah, namun rentan terhadap race condition. Sebaliknya, proses multiprocessing terisolasi sepenuhnya sehingga lebih aman untuk komputasi paralel intensif CPU.

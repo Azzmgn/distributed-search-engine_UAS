@@ -1,0 +1,1 @@
+Paradigma MapReduce membagi komputasi terdistribusi menjadi dua fase utama yaitu tahap Map untuk menyaring dan memetakan data secara paralel, serta tahap Reduce untuk mengumpulkan dan menggabungkan hasil perantara. Model pemrograman ini banyak diimplementasikan dalam pemrosesan data skala besar dan pembangunan indeks mesin pencari modern.

@@ -1,0 +1,1 @@
+Algoritma pemeringkatan TF-IDF menghitung bobot relevansi kata berdasarkan frekuensi istilah dalam dokumen dan kebalikan frekuensi dokumen dalam korpus. Pendekatan yang lebih modern seperti algoritma Okapi BM25 menambahkan parameter saturasi frekuensi istilah dan normalisasi panjang dokumen sehingga menghasilkan skor pemeringkatan pencarian informasi yang lebih akurat dan stabil.

@@ -1,0 +1,1 @@
+Protokol komunikasi jaringan TCP socket menyediakan layanan transmisi data yang andal, berurutan, dan bebas kesalahan antar komputer. Karena TCP bekerja berbasis aliran byte atau byte stream, aplikasi terdistribusi harus menerapkan mekanisme length prefix framing untuk memisahkan batas pesan JSON dan mencegah fenomena fragmentasi paket atau sticky packets di buffer jaringan.

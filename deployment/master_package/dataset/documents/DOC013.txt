@@ -1,0 +1,1 @@
+Skalabilitas sistem terdistribusi dapat dicapai melalui penskalaan vertikal dengan menambah spesifikasi satu mesin atau penskalaan horisontal dengan menambah jumlah komputer dalam jaringan. Penskalaan horisontal lebih disukai dalam sistem pencarian terdistribusi karena menawarkan fleksibilitas kapasitas dan efisiensi biaya yang jauh lebih tinggi.

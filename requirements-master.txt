@@ -1,0 +1,2 @@
+# Master runtime is standard-library only; psutil enables optional benchmark metrics.
+psutil>=5.9.0

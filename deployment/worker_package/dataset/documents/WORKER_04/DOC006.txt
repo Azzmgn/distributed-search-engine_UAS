@@ -1,0 +1,1 @@
+Dynamic load balancing bertujuan mendistribusikan beban kerja secara adaptif pada komputer Worker dengan spesifikasi perangkat keras yang heterogen. Dengan memperhitungkan jumlah core prosesor, kapasitas RAM, dan kecepatan pemrosesan aktual, sistem dapat mencegah timbulnya straggler worker yang memperlambat total waktu penyelesaian komputasi paralel terdistribusi.
